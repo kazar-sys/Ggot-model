@@ -1,0 +1,38 @@
+name: ggot-env
+channels:
+  - defaults
+  - conda-forge
+
+dependencies:
+  # Base Python
+  - python=3.10
+
+  # Calcul scientifique
+  - numpy>=1.24
+  - scipy>=1.10
+  - pandas>=2.0
+
+  # Visualisation
+  - matplotlib>=3.8
+  - seaborn>=0.13
+
+  # Machine learning (si besoin futur)
+  - scikit-learn>=1.4
+  - joblib
+
+  # Deep learning (optionnel, déjà utilisé dans run_model)
+  - pytorch>=2.3
+  - torchvision
+  - torchaudio
+  - cpuonly  # supprime cette ligne si tu veux installer CUDA (voir plus bas)
+
+  # I/O
+  - h5py  # lecture de fichiers .mat
+  - pyyaml
+  - tqdm
+
+  # Outils divers
+  - ipykernel
+  - pip
+  - pip:
+      - networkx  # utile si tu veux manipuler le graphe PPI
